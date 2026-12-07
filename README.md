@@ -12,6 +12,11 @@
 | `configs/gtk-3.0`, `configs/gtk-4.0` | GTK-темы и цвета |
 | `configs/opencode` | Конфиг OpenCode (без ключей: секреты читаются из `{env:...}`) |
 | `scripts/` | Вспомогательные скрипты (синхронизация темы, утилиты) |
+| `agents/` | AI-агенты на Python (локальная Ollama: agent, chat, terminal) |
+| `wallpapers/` | Кураторский набор обоев (сжатые, полная коллекция — локально) |
+| `pkglist.txt` | Явно установленные пакеты pacman |
+| `pkglist-foreign.txt` | Пакеты из AUR/внешних репозиториев |
+| `flatpak.txt` | Установленные Flatpak-приложения |
 
 ## Требования
 

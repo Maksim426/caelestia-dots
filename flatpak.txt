@@ -1,0 +1,4 @@
+ai.jan.Jan	flathub
+com.nvidia.geforcenow	GeForceNOW
+net.millida.launcher	millida-launcher
+org.vinegarhq.Sober	flathub
