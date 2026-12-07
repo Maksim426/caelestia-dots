@@ -29,10 +29,11 @@
 ```sh
 git clone https://github.com/<your>/caelestia-dots.git
 cd caelestia-dots
-./install.sh
+./install-packages.sh   # пакеты из pkglist/aur/flatpak
+./install.sh            # конфиги
 ```
 
-Скрипт делает бэкап существующих конфигов (`~/.config/*.bak-<date>`) и копирует файлы.
+Скрипт `install.sh` делает бэкап существующих конфигов (`~/.config/*.bak-<date>`) и копирует файлы.
 
 ## Секреты
 
@@ -40,8 +41,8 @@ cd caelestia-dots
 
 ## Скриншоты
 
-Добавлю позже.
+![Бар Caelestia](docs/bar.png)
 
 ## Лицензия
 
-MIT
+MIT — см. [LICENSE](LICENSE)
